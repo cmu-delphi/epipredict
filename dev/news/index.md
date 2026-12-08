@@ -1,5 +1,11 @@
 # Changelog
 
+## epipredict 0.2.10
+
+- `layer_residual_quantiles(by_key = )` reports keys with missing
+  training residuals, and warns when unseen prediction keys yield `NA`
+  quantiles.
+
 ## epipredict 0.2.9
 
 - `layer_residual_quantiles(by_key = )` now computes residual quantiles

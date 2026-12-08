@@ -421,7 +421,7 @@ update_frosting
 #>     x <- remove_frosting(x)
 #>     add_frosting(x, frosting)
 #> }
-#> <bytecode: 0x55fa5d3fd8f0>
+#> <bytecode: 0x6218b7342cf8>
 #> <environment: namespace:epipredict>
 ```
 
